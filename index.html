@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALEX CHEN - Creative Developer & Designer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">Alex Chen</span>
+            </div>
+            <div class="nav-controls">
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link" data-en="Home" data-zh="首頁">首頁</a></li>
+                    <li><a href="#about" class="nav-link" data-en="About" data-zh="關於">關於</a></li>
+                    <li><a href="#achievements" class="nav-link" data-en="Achievements" data-zh="成就">成就</a></li>
+                    <li><a href="#contact" class="nav-link" data-en="Contact" data-zh="聯絡">聯絡</a></li>
+                </ul>
+                <div class="controls">
+                    <button class="theme-toggle" id="themeToggle" title="切換主題">
+                        <span class="theme-icon">☀️</span>
+                    </button>
+                    <button class="lang-toggle" id="langToggle" data-en="EN" data-zh="中">中</button>
+                </div>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title" data-en="Crafting Digital Experiences" data-zh="打造數位體驗">打造數位體驗</h1>
+                <p class="hero-subtitle" data-en="Creative Developer & UI/UX Designer" data-zh="創意開發者與UI/UX設計師">創意開發者與UI/UX設計師</p>
+                <p class="hero-description" data-en="I transform ideas into elegant, interactive digital solutions with passion for design and code" data-zh="我熱衷於將創意想法轉化為優雅、互動的數位解決方案">我熱衷於將創意想法轉化為優雅、互動的數位解決方案</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" data-en="Explore My Work" data-zh="探索作品">探索作品</button>
+                    <button class="btn btn-secondary" data-en="Get in Touch" data-zh="取得聯絡">取得聯絡</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <svg class="fairytale-scene" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                    <defs>
+                        <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#E0F6FF;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="grassGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" style="stop-color:#90EE90;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#228B22;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+
+                    <!-- Sky background -->
+                    <rect width="800" height="600" fill="url(#skyGrad)"/>
+
+                    <!-- Distant Mountains -->
+                    <polygon points="0,300 200,150 400,300" fill="#B0E0E6" opacity="0.6"/>
+                    <polygon points="400,300 600,180 800,300" fill="#B0E0E6" opacity="0.6"/>
+
+                    <!-- Clouds -->
+                    <g class="cloud cloud-1">
+                        <ellipse cx="100" cy="80" rx="40" ry="25" fill="white" opacity="0.8"/>
+                        <ellipse cx="70" cy="85" rx="30" ry="20" fill="white" opacity="0.8"/>
+                        <ellipse cx="130" cy="85" rx="35" ry="20" fill="white" opacity="0.8"/>
+                    </g>
+                    <g class="cloud cloud-2">
+                        <ellipse cx="650" cy="120" rx="50" ry="30" fill="white" opacity="0.7"/>
+                        <ellipse cx="610" cy="125" rx="35" ry="22" fill="white" opacity="0.7"/>
+                        <ellipse cx="690" cy="125" rx="40" ry="22" fill="white" opacity="0.7"/>
+                    </g>
+
+                    <!-- Grass -->
+                    <rect y="400" width="800" height="200" fill="url(#grassGrad)"/>
+
+                    <!-- Left Tree -->
+                    <g class="tree tree-left">
+                        <rect x="80" y="300" width="40" height="120" fill="#8B4513"/>
+                        <circle cx="100" cy="280" r="70" fill="#228B22"/>
+                        <circle cx="60" cy="260" r="50" fill="#32CD32"/>
+                        <circle cx="140" cy="270" r="55" fill="#32CD32"/>
+                    </g>
+
+                    <!-- Right Tree -->
+                    <g class="tree tree-right">
+                        <rect x="650" y="320" width="50" height="100" fill="#8B4513"/>
+                        <circle cx="675" cy="290" r="80" fill="#228B22"/>
+                        <circle cx="630" cy="260" r="55" fill="#32CD32"/>
+                        <circle cx="720" cy="265" r="60" fill="#32CD32"/>
+                    </g>
+
+                    <!-- Flowers Group 1 -->
+                    <g class="flower flower-1">
+                        <circle cx="150" cy="460" r="3" fill="#FFD700"/>
+                        <circle cx="140" cy="450" r="8" fill="#FF1493"/>
+                        <circle cx="150" cy="440" r="8" fill="#FF1493"/>
+                        <circle cx="160" cy="450" r="8" fill="#FF1493"/>
+                        <circle cx="150" cy="450" r="8" fill="#FFB6C1"/>
+                        <line x1="150" y1="460" x2="150" y2="480" stroke="#228B22" stroke-width="2"/>
+                    </g>
+
+                    <!-- Flowers Group 2 -->
+                    <g class="flower flower-2">
+                        <circle cx="250" cy="470" r="3" fill="#FFD700"/>
+                        <circle cx="240" cy="460" r="8" fill="#FF69B4"/>
+                        <circle cx="250" cy="450" r="8" fill="#FF69B4"/>
+                        <circle cx="260" cy="460" r="8" fill="#FF69B4"/>
+                        <circle cx="250" cy="460" r="8" fill="#FFB6C1"/>
+                        <line x1="250" y1="470" x2="250" y2="490" stroke="#228B22" stroke-width="2"/>
+                    </g>
+
+                    <!-- Flowers Group 3 -->
+                    <g class="flower flower-3">
+                        <circle cx="600" cy="480" r="3" fill="#FFD700"/>
+                        <circle cx="590" cy="470" r="8" fill="#FFD700"/>
+                        <circle cx="600" cy="460" r="8" fill="#FFD700"/>
+                        <circle cx="610" cy="470" r="8" fill="#FFD700"/>
+                        <circle cx="600" cy="470" r="8" fill="#FFA500"/>
+                        <line x1="600" y1="480" x2="600" y2="500" stroke="#228B22" stroke-width="2"/>
+                    </g>
+
+                    <!-- Flowers Group 4 -->
+                    <g class="flower flower-4">
+                        <circle cx="450" cy="490" r="3" fill="#FFD700"/>
+                        <circle cx="440" cy="480" r="8" fill="#FF00FF"/>
+                        <circle cx="450" cy="470" r="8" fill="#FF00FF"/>
+                        <circle cx="460" cy="480" r="8" fill="#FF00FF"/>
+                        <circle cx="450" cy="480" r="8" fill="#DDA0DD"/>
+                        <line x1="450" y1="490" x2="450" y2="510" stroke="#228B22" stroke-width="2"/>
+                    </g>
+
+                    <!-- Flowers Group 5 -->
+                    <g class="flower flower-5">
+                        <circle cx="350" cy="485" r="3" fill="#FFD700"/>
+                        <circle cx="340" cy="475" r="8" fill="#00CED1"/>
+                        <circle cx="350" cy="465" r="8" fill="#00CED1"/>
+                        <circle cx="360" cy="475" r="8" fill="#00CED1"/>
+                        <circle cx="350" cy="475" r="8" fill="#87CEEB"/>
+                        <line x1="350" y1="485" x2="350" y2="505" stroke="#228B22" stroke-width="2"/>
+                    </g>
+
+                    <!-- Cute Bunny -->
+                    <g class="animal bunny" transform="translate(120, 380)">
+                        <!-- Body -->
+                        <ellipse cx="0" cy="0" rx="25" ry="30" fill="#FFB6C1"/>
+                        <!-- Head -->
+                        <circle cx="0" cy="-40" r="20" fill="#FFB6C1"/>
+                        <!-- Left Ear -->
+                        <ellipse cx="-8" cy="-60" rx="6" ry="20" fill="#FFB6C1" transform="rotate(-20 -8 -60)"/>
+                        <ellipse cx="-8" cy="-55" rx="3" ry="15" fill="#FFC0CB" transform="rotate(-20 -8 -55)"/>
+                        <!-- Right Ear -->
+                        <ellipse cx="8" cy="-60" rx="6" ry="20" fill="#FFB6C1" transform="rotate(20 8 -60)"/>
+                        <ellipse cx="8" cy="-55" rx="3" ry="15" fill="#FFC0CB" transform="rotate(20 8 -55)"/>
+                        <!-- Eyes -->
+                        <circle cx="-7" cy="-42" r="2" fill="black"/>
+                        <circle cx="7" cy="-42" r="2" fill="black"/>
+                        <!-- Nose -->
+                        <circle cx="0" cy="-38" r="2" fill="#FF69B4"/>
+                        <!-- Mouth -->
+                        <path d="M 0,-38 Q -3,-35 -5,-36" stroke="black" stroke-width="1.5" fill="none"/>
+                        <path d="M 0,-38 Q 3,-35 5,-36" stroke="black" stroke-width="1.5" fill="none"/>
+                        <!-- Front Paws -->
+                        <ellipse cx="-12" cy="20" rx="6" ry="12" fill="#FFB6C1"/>
+                        <ellipse cx="12" cy="20" rx="6" ry="12" fill="#FFB6C1"/>
+                        <!-- Back Paws -->
+                        <ellipse cx="-18" cy="25" rx="7" ry="8" fill="#FFB6C1"/>
+                        <ellipse cx="18" cy="25" rx="7" ry="8" fill="#FFB6C1"/>
+                        <!-- Tail -->
+                        <circle cx="0" cy="30" r="8" fill="#FFB6C1"/>
+                    </g>
+
+                    <!-- Cute Deer -->
+                    <g class="animal deer" transform="translate(500, 390)">
+                        <!-- Body -->
+                        <ellipse cx="0" cy="0" rx="28" ry="32" fill="#CD853F"/>
+                        <!-- Head -->
+                        <circle cx="0" cy="-42" r="18" fill="#CD853F"/>
+                        <!-- Left Antler -->
+                        <line x1="-5" y1="-60" x2="-12" y2="-75" stroke="#8B4513" stroke-width="2"/>
+                        <line x1="-12" y1="-75" x2="-15" y2="-85" stroke="#8B4513" stroke-width="1.5"/>
+                        <!-- Right Antler -->
+                        <line x1="5" y1="-60" x2="12" y2="-75" stroke="#8B4513" stroke-width="2"/>
+                        <line x1="12" y1="-75" x2="15" y2="-85" stroke="#8B4513" stroke-width="1.5"/>
+                        <!-- Eyes -->
+                        <circle cx="-6" cy="-44" r="2.5" fill="black"/>
+                        <circle cx="6" cy="-44" r="2.5" fill="black"/>
+                        <!-- Nose -->
+                        <ellipse cx="0" cy="-40" rx="2" ry="3" fill="#8B4513"/>
+                        <!-- Spots -->
+                        <circle cx="-15" cy="-5" r="4" fill="#FFFACD" opacity="0.7"/>
+                        <circle cx="15" cy="-5" r="4" fill="#FFFACD" opacity="0.7"/>
+                        <!-- Legs -->
+                        <rect x="-18" y="25" width="6" height="20" fill="#CD853F"/>
+                        <rect x="-6" y="25" width="6" height="20" fill="#CD853F"/>
+                        <rect x="6" y="25" width="6" height="20" fill="#CD853F"/>
+                        <rect x="18" y="25" width="6" height="20" fill="#CD853F"/>
+                        <!-- Tail -->
+                        <ellipse cx="0" cy="30" rx="5" ry="12" fill="#8B4513"/>
+                    </g>
+
+                    <!-- Cute Bird -->
+                    <g class="animal bird" transform="translate(250, 320)">
+                        <!-- Body -->
+                        <ellipse cx="0" cy="0" rx="18" ry="20" fill="#FFD700"/>
+                        <!-- Head -->
+                        <circle cx="0" cy="-22" r="14" fill="#FFD700"/>
+                        <!-- Beak -->
+                        <polygon points="14,-20 24,-20 14,-18" fill="#FF8C00"/>
+                        <!-- Eye -->
+                        <circle cx="8" cy="-24" r="2" fill="black"/>
+                        <!-- Wings -->
+                        <ellipse cx="-18" cy="0" rx="8" ry="15" fill="#FFA500" transform="rotate(-30 -18 0)"/>
+                        <ellipse cx="18" cy="0" rx="8" ry="15" fill="#FFA500" transform="rotate(30 18 0)"/>
+                        <!-- Tail feathers -->
+                        <polygon points="0,18 -8,28 0,22 8,28" fill="#FF8C00"/>
+                        <!-- Feet -->
+                        <line x1="-8" y1="18" x2="-8" y2="25" stroke="#FF8C00" stroke-width="2"/>
+                        <line x1="8" y1="18" x2="8" y2="25" stroke="#FF8C00" stroke-width="2"/>
+                    </g>
+
+                    <!-- Cute Butterfly -->
+                    <g class="animal butterfly" transform="translate(350, 250)">
+                        <!-- Left upper wing -->
+                        <ellipse cx="-15" cy="-10" rx="12" ry="18" fill="#FF69B4" transform="rotate(-30 -15 -10)"/>
+                        <circle cx="-18" cy="-15" r="3" fill="#FFD700"/>
+                        <!-- Right upper wing -->
+                        <ellipse cx="15" cy="-10" rx="12" ry="18" fill="#FF69B4" transform="rotate(30 15 -10)"/>
+                        <circle cx="18" cy="-15" r="3" fill="#FFD700"/>
+                        <!-- Left lower wing -->
+                        <ellipse cx="-12" cy="10" rx="10" ry="14" fill="#FF1493" transform="rotate(-20 -12 10)"/>
+                        <!-- Right lower wing -->
+                        <ellipse cx="12" cy="10" rx="10" ry="14" fill="#FF1493" transform="rotate(20 12 10)"/>
+                        <!-- Body -->
+                        <ellipse cx="0" cy="0" rx="4" ry="10" fill="#333"/>
+                        <!-- Head -->
+                        <circle cx="0" cy="-12" r="3" fill="#333"/>
+                        <!-- Antennae -->
+                        <line x1="-2" y1="-14" x2="-5" y2="-20" stroke="#333" stroke-width="1"/>
+                        <line x1="2" y1="-14" x2="5" y2="-20" stroke="#333" stroke-width="1"/>
+                        <circle cx="-5" cy="-20" r="1.5" fill="#FF69B4"/>
+                        <circle cx="5" cy="-20" r="1.5" fill="#FF69B4"/>
+                    </g>
+
+                    <!-- Cute Ladybug -->
+                    <g class="animal ladybug" transform="translate(700, 420)">
+                        <!-- Shell -->
+                        <ellipse cx="0" cy="0" rx="18" ry="20" fill="#FF0000"/>
+                        <!-- Head -->
+                        <circle cx="0" cy="-22" r="8" fill="#000"/>
+                        <!-- Eyes -->
+                        <circle cx="-3" cy="-24" r="1.5" fill="white"/>
+                        <circle cx="3" cy="-24" r="1.5" fill="white"/>
+                        <!-- Spots -->
+                        <circle cx="-8" cy="-3" r="3" fill="#000"/>
+                        <circle cx="8" cy="-3" r="3" fill="#000"/>
+                        <circle cx="-8" cy="8" r="3" fill="#000"/>
+                        <circle cx="8" cy="8" r="3" fill="#000"/>
+                        <circle cx="0" cy="15" r="3" fill="#000"/>
+                        <!-- Center line -->
+                        <line x1="0" y1="-20" x2="0" y2="20" stroke="#000" stroke-width="1"/>
+                        <!-- Legs -->
+                        <line x1="-12" y1="0" x2="-16" y2="8" stroke="#000" stroke-width="1.5"/>
+                        <line x1="-12" y1="8" x2="-16" y2="16" stroke="#000" stroke-width="1.5"/>
+                        <line x1="12" y1="0" x2="16" y2="8" stroke="#000" stroke-width="1.5"/>
+                        <line x1="12" y1="8" x2="16" y2="16" stroke="#000" stroke-width="1.5"/>
+                    </g>
+
+                    <!-- Cute Hedgehog -->
+                    <g class="animal hedgehog" transform="translate(320, 400)">
+                        <!-- Body -->
+                        <ellipse cx="0" cy="0" rx="20" ry="22" fill="#8B4513"/>
+                        <!-- Head -->
+                        <circle cx="0" cy="-25" r="15" fill="#8B4513"/>
+                        <!-- Snout -->
+                        <ellipse cx="0" cy="-18" rx="8" ry="10" fill="#A0522D"/>
+                        <!-- Eyes -->
+                        <circle cx="-6" cy="-27" r="2" fill="black"/>
+                        <circle cx="6" cy="-27" r="2" fill="black"/>
+                        <!-- Nose -->
+                        <circle cx="0" cy="-18" r="2" fill="#333"/>
+                        <!-- Spines -->
+                        <line x1="-18" y1="-15" x2="-25" y2="-25" stroke="#654321" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="-10" y1="-30" x2="-12" y2="-38" stroke="#654321" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="0" y1="-32" x2="0" y2="-40" stroke="#654321" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="10" y1="-30" x2="12" y2="-38" stroke="#654321" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="18" y1="-15" x2="25" y2="-25" stroke="#654321" stroke-width="2" stroke-linecap="round"/>
+                        <!-- Feet -->
+                        <ellipse cx="-15" cy="18" rx="5" ry="6" fill="#8B4513"/>
+                        <ellipse cx="15" cy="18" rx="5" ry="6" fill="#8B4513"/>
+                    </g>
+
+                    <!-- Floating sparkles -->
+                    <g class="sparkles">
+                        <circle cx="400" cy="150" r="2" fill="#FFD700" opacity="0.7" class="sparkle"/>
+                        <circle cx="500" cy="200" r="1.5" fill="#FFD700" opacity="0.6" class="sparkle"/>
+                        <circle cx="300" cy="180" r="1.5" fill="#FFD700" opacity="0.6" class="sparkle"/>
+                        <circle cx="600" cy="250" r="2" fill="#FFD700" opacity="0.7" class="sparkle"/>
+                    </g>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-en="About Me" data-zh="關於我">關於我</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <p data-en="Hello! I'm Alex Chen, a passionate creative developer and designer based in Taipei, Taiwan. With 8+ years of experience in digital design and web development, I specialize in creating beautiful, functional digital experiences that users love." data-zh="你好！我是Alex Chen，一位充滿熱情的創意開發者和設計師，現居台北。擁有8年以上的數位設計和網頁開發經驗，我專注於創造美觀、實用的數位體驗。">你好！我是Alex Chen，一位充滿熱情的創意開發者和設計師，現居台北。擁有8年以上的數位設計和網頁開發經驗，我專注於創造美觀、實用的數位體驗。</p>
+                    
+                    <div class="skills-container">
+                        <h3 data-en="Skills & Expertise" data-zh="技能與專業">技能與專業</h3>
+                        <div class="skills-grid">
+                            <div class="skill-card">
+                                <div class="skill-icon">🎨</div>
+                                <p data-en="UI/UX Design" data-zh="UI/UX設計">UI/UX設計</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon">💻</div>
+                                <p data-en="Web Development" data-zh="網頁開發">網頁開發</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon">✨</div>
+                                <p data-en="Animation & Motion" data-zh="動畫與動效">動畫與動效</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon">📱</div>
+                                <p data-en="Responsive Design" data-zh="響應式設計">響應式設計</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon">🚀</div>
+                                <p data-en="Frontend Performance" data-zh="前端優化">前端優化</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon">🎯</div>
+                                <p data-en="User Research" data-zh="用戶研究">用戶研究</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <div class="stat-number">150+</div>
+                        <p data-en="Projects Completed" data-zh="完成項目">完成項目</p>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">85+</div>
+                        <p data-en="Happy Clients" data-zh="滿意客戶">滿意客戶</p>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">12</div>
+                        <p data-en="Awards Won" data-zh="獲獎次數">獲獎次數</p>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">8+</div>
+                        <p data-en="Years Experience" data-zh="年工作經驗">年工作經驗</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-en="Featured Projects" data-zh="精選作品">精選作品</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Van Gogh's Starry Night -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" class="artist-painting">
+                            <defs>
+                                <radialGradient id="starGradient">
+                                    <stop offset="0%" style="stop-color:#FFFF99;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#FFD700;stop-opacity:0.3" />
+                                </radialGradient>
+                            </defs>
+                            <rect width="400" height="300" fill="#001f3f"/>
+                            <!-- Background stars -->
+                            <circle cx="80" cy="40" r="2" fill="#FFFF99" opacity="0.8"/>
+                            <circle cx="150" cy="30" r="2" fill="#FFFF99" opacity="0.6"/>
+                            <circle cx="250" cy="50" r="2" fill="#FFFF99" opacity="0.7"/>
+                            <circle cx="320" cy="35" r="2" fill="#FFFF99" opacity="0.5"/>
+                            <!-- Swirling sky -->
+                            <circle cx="200" cy="100" r="80" fill="none" stroke="#0047AB" stroke-width="2" opacity="0.4"/>
+                            <circle cx="200" cy="100" r="60" fill="none" stroke="#1E90FF" stroke-width="2" opacity="0.3"/>
+                            <!-- Large crescent moon -->
+                            <circle cx="320" cy="60" r="35" fill="#FFFF99"/>
+                            <circle cx="335" cy="50" r="35" fill="#001f3f"/>
+                            <!-- Bright stars with glow -->
+                            <circle cx="200" cy="80" r="4" fill="url(#starGradient)"/>
+                            <circle cx="180" cy="120" r="3" fill="url(#starGradient)"/>
+                            <circle cx="240" cy="110" r="3" fill="url(#starGradient)"/>
+                            <!-- Village silhouette -->
+                            <polygon points="0,220 50,180 80,200 120,160 160,190 200,150 240,190 280,170 320,200 360,180 400,220 400,300 0,300" fill="#0a0a2e"/>
+                            <!-- Church spire -->
+                            <polygon points="180,150 175,180 185,180" fill="#05051a"/>
+                            <rect x="177" y="180" width="6" height="40" fill="#05051a"/>
+                        </svg>
+                        <div class="project-overlay">
+                            <span data-en="View Project" data-zh="查看項目">查看項目</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-en="The Starry Night" data-zh="星月夜">星月夜</h3>
+                        <p data-en="Vincent van Gogh's iconic masterpiece painting the turbulent beauty of a night sky over a quiet village." data-zh="文森特·梵高的標誌性傑作，描繪安靜村莊上方夜空的湍流之美。">文森特·梵高的標誌性傑作，描繪安靜村莊上方夜空的湍流之美。</p>
+                        <div class="project-tags">
+                            <span data-en="Van Gogh" data-zh="梵高">梵高</span>
+                            <span data-en="Post-Impressionism" data-zh="後印象派">後印象派</span>
+                            <span data-en="1889" data-zh="1889年">1889年</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Monet's Water Lilies -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" class="artist-painting">
+                            <rect width="400" height="300" fill="#E8F4F8"/>
+                            <!-- Water ripples -->
+                            <circle cx="200" cy="150" r="100" fill="none" stroke="#B0D4E8" stroke-width="1" opacity="0.5"/>
+                            <circle cx="200" cy="150" r="80" fill="none" stroke="#A0C8E0" stroke-width="1" opacity="0.4"/>
+                            <circle cx="200" cy="150" r="120" fill="none" stroke="#B0D4E8" stroke-width="1" opacity="0.3"/>
+                            <!-- Bridge -->
+                            <path d="M 100,180 Q 200,120 300,180" stroke="#8B7355" stroke-width="6" fill="none"/>
+                            <!-- Water lilies -->
+                            <circle cx="120" cy="200" r="35" fill="#90EE90" opacity="0.6"/>
+                            <ellipse cx="110" cy="190" rx="12" ry="16" fill="#FFB6D9" opacity="0.8"/>
+                            <ellipse cx="130" cy="190" rx="12" ry="16" fill="#FFB6D9" opacity="0.8"/>
+                            <ellipse cx="120" cy="210" rx="12" ry="16" fill="#FFC0DC" opacity="0.8"/>
+                            <circle cx="120" cy="200" r="8" fill="#FFD700" opacity="0.7"/>
+                            <!-- More lilies -->
+                            <circle cx="280" cy="220" r="40" fill="#90EE90" opacity="0.5"/>
+                            <ellipse cx="270" cy="210" rx="12" ry="16" fill="#FFB6D9" opacity="0.7"/>
+                            <ellipse cx="290" cy="210" rx="12" ry="16" fill="#FFB6D9" opacity="0.7"/>
+                            <circle cx="280" cy="220" r="8" fill="#FFD700" opacity="0.6"/>
+                            <!-- Sky reflection -->
+                            <rect width="400" height="60" fill="#E0F6FF" opacity="0.3"/>
+                        </svg>
+                        <div class="project-overlay">
+                            <span data-en="View Project" data-zh="查看項目">查看項目</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-en="Water Lilies" data-zh="睡蓮">睡蓮</h3>
+                        <p data-en="Claude Monet's iconic impressionist series capturing the play of light on water with shimmering colors." data-zh="克勞德·莫奈標誌性印象派系列，捕捉水面光線的波動和閃爍的色彩。">克勞德·莫奈標誌性印象派系列，捕捉水面光線的波動和閃爍的色彩。</p>
+                        <div class="project-tags">
+                            <span data-en="Monet" data-zh="莫奈">莫奈</span>
+                            <span data-en="Impressionism" data-zh="印象派">印象派</span>
+                            <span data-en="1906" data-zh="1906年">1906年</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Van Gogh's Sunflowers -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" class="artist-painting">
+                            <rect width="400" height="300" fill="#FFFACD"/>
+                            <!-- Vase -->
+                            <path d="M 150,200 L 140,240 L 260,240 L 250,200 Z" fill="#CD853F" stroke="#8B4513" stroke-width="2"/>
+                            <ellipse cx="200" cy="200" rx="55" ry="15" fill="#D2691E"/>
+                            <!-- Stems -->
+                            <line x1="160" y1="200" x2="140" y2="80" stroke="#228B22" stroke-width="3"/>
+                            <line x1="200" y1="200" x2="200" y2="40" stroke="#228B22" stroke-width="3"/>
+                            <line x1="240" y1="200" x2="260" y2="70" stroke="#228B22" stroke-width="3"/>
+                            <!-- Petals outer -->
+                            <circle cx="200" cy="50" r="20" fill="#FFD700"/>
+                            <circle cx="225" cy="65" r="20" fill="#FFD700"/>
+                            <circle cx="235" cy="90" r="20" fill="#FFA500"/>
+                            <circle cx="220" cy="115" r="18" fill="#FFD700"/>
+                            <circle cx="180" cy="120" r="18" fill="#FFD700"/>
+                            <circle cx="160" cy="100" r="20" fill="#FFA500"/>
+                            <circle cx="170" cy="70" r="20" fill="#FFD700"/>
+                            <!-- Center -->
+                            <circle cx="200" cy="90" r="25" fill="#FF8C00"/>
+                            <circle cx="190" cy="80" r="2" fill="#8B6914"/>
+                            <circle cx="200" cy="80" r="2" fill="#8B6914"/>
+                            <circle cx="210" cy="80" r="2" fill="#8B6914"/>
+                            <circle cx="195" cy="92" r="2" fill="#8B6914"/>
+                            <circle cx="205" cy="92" r="2" fill="#8B6914"/>
+                            <!-- More flowers -->
+                            <circle cx="140" cy="80" r="18" fill="#FFD700"/>
+                            <circle cx="115" cy="95" r="8" fill="#FF8C00"/>
+                            <circle cx="260" cy="70" r="16" fill="#FFD700"/>
+                            <circle cx="285" cy="85" r="7" fill="#FF8C00"/>
+                        </svg>
+                        <div class="project-overlay">
+                            <span data-en="View Project" data-zh="查看項目">查看項目</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-en="Sunflowers" data-zh="向日葵">向日葵</h3>
+                        <p data-en="Van Gogh's vibrant still life celebrating the beauty of sunflowers with bold, expressive brushstrokes." data-zh="梵高充滿活力的靜物畫，慶祝向日葵的美麗，筆觸大膽而富有表現力。">梵高充滿活力的靜物畫，慶祝向日葵的美麗，筆觸大膽而富有表現力。</p>
+                        <div class="project-tags">
+                            <span data-en="Van Gogh" data-zh="梵高">梵高</span>
+                            <span data-en="Still Life" data-zh="靜物">靜物</span>
+                            <span data-en="1889" data-zh="1889年">1889年</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Klimt's The Kiss -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" class="artist-painting">
+                            <defs>
+                                <pattern id="goldPattern" x="0" y="0" width="10" height="10" patternUnits="userSpaceOnUse">
+                                    <rect width="10" height="10" fill="#FFD700"/>
+                                    <circle cx="5" cy="5" r="2" fill="#DAA520"/>
+                                </pattern>
+                            </defs>
+                            <rect width="400" height="500" fill="#1a1410"/>
+                            <!-- Gold background -->
+                            <rect x="80" y="100" width="240" height="280" fill="url(#goldPattern)" opacity="0.9"/>
+                            <!-- Ornamental details -->
+                            <circle cx="100" cy="120" r="15" fill="#FFD700" opacity="0.7"/>
+                            <circle cx="300" cy="120" r="15" fill="#FFD700" opacity="0.7"/>
+                            <circle cx="100" cy="360" r="15" fill="#FFD700" opacity="0.7"/>
+                            <circle cx="300" cy="360" r="15" fill="#FFD700" opacity="0.7"/>
+                            <!-- His figure -->
+                            <rect x="100" y="180" width="80" height="120" fill="#8B4513" rx="5"/>
+                            <circle cx="140" cy="160" r="20" fill="#D2B48C"/>
+                            <!-- Her figure -->
+                            <rect x="220" y="200" width="70" height="100" fill="#CD5C5C" rx="5"/>
+                            <circle cx="250" cy="180" r="18" fill="#F0E68C"/>
+                            <!-- Kiss - lips meeting -->
+                            <ellipse cx="195" cy="240" rx="15" ry="10" fill="#FF1493" opacity="0.8"/>
+                            <!-- Decorative gold elements around figures -->
+                            <circle cx="110" cy="200" r="8" fill="#FFD700" opacity="0.8"/>
+                            <circle cx="130" cy="220" r="6" fill="#FFD700" opacity="0.7"/>
+                            <circle cx="270" cy="220" r="8" fill="#FFD700" opacity="0.8"/>
+                            <circle cx="290" cy="240" r="6" fill="#FFD700" opacity="0.7"/>
+                            <!-- Ornamental frame -->
+                            <rect x="60" y="80" width="280" height="320" fill="none" stroke="#DAA520" stroke-width="8" opacity="0.6"/>
+                        </svg>
+                        <div class="project-overlay">
+                            <span data-en="View Project" data-zh="查看項目">查看項目</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-en="The Kiss" data-zh="吻">吻</h3>
+                        <p data-en="Gustav Klimt's masterpiece with exquisite gold leaf and ornate patterns representing love and intimacy." data-zh="古斯塔夫·克里姆特的傑作，採用精緻的金箔和華麗圖案，代表愛與親密。">古斯塔夫·克里姆特的傑作，採用精緻的金箔和華麗圖案，代表愛與親密。</p>
+                        <div class="project-tags">
+                            <span data-en="Klimt" data-zh="克里姆特">克里姆特</span>
+                            <span data-en="Art Nouveau" data-zh="新藝術">新藝術</span>
+                            <span data-en="1908" data-zh="1908年">1908年</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hokusai's The Great Wave -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" class="artist-painting">
+                            <rect width="400" height="300" fill="#B0D4E8"/>
+                            <!-- Great wave -->
+                            <path d="M 0,150 Q 50,100 100,120 T 200,100 T 300,130 L 300,180 Q 200,200 100,190 Z" fill="#1E90FF" opacity="0.8"/>
+                            <path d="M 0,160 Q 50,120 100,140 T 200,120 T 300,150 L 300,200 Q 200,210 100,200 Z" fill="#4169E1" opacity="0.7"/>
+                            <!-- Wave crest spray -->
+                            <polygon points="100,100 95,80 105,85 110,75 100,90" fill="#E0F6FF"/>
+                            <polygon points="200,100 195,75 205,82 215,70 200,88" fill="#E0F6FF"/>
+                            <polygon points="300,130 295,105 305,115 320,100 310,125" fill="#E0F6FF"/>
+                            <!-- Mt. Fuji in background -->
+                            <polygon points="350,200 380,100 360,200" fill="#FFB6C1" opacity="0.7"/>
+                            <polygon points="355,200 375,130 365,200" fill="#FFC0CB" opacity="0.6"/>
+                            <!-- Snow cap on mountain -->
+                            <polygon points="375,100 368,115 382,115" fill="#FFFACD"/>
+                            <!-- Water details -->
+                            <circle cx="50" cy="220" r="3" fill="#4169E1" opacity="0.5"/>
+                            <circle cx="120" cy="230" r="2" fill="#4169E1" opacity="0.4"/>
+                            <circle cx="250" cy="240" r="3" fill="#4169E1" opacity="0.5"/>
+                            <!-- Boat in distance -->
+                            <rect x="20" y="210" width="40" height="15" fill="#8B4513" rx="3"/>
+                            <polygon points="30,210 40,190 50,210" fill="#CD853F"/>
+                        </svg>
+                        <div class="project-overlay">
+                            <span data-en="View Project" data-zh="查看項目">查看項目</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-en="The Great Wave" data-zh="神奈川沖浪裡">神奈川沖浪裡</h3>
+                        <p data-en="Katsushika Hokusai's iconic Japanese woodblock print capturing the power and beauty of ocean waves." data-zh="葛飾北齋標誌性的日本木刻版畫，捕捉海浪的力量和美麗。">葛飾北齋標誌性的日本木刻版畫，捕捉海浪的力量和美麗。</p>
+                        <div class="project-tags">
+                            <span data-en="Hokusai" data-zh="北齋">北齋</span>
+                            <span data-en="Ukiyo-e" data-zh="浮世繪">浮世繪</span>
+                            <span data-en="1830" data-zh="1830年">1830年</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Picasso's Guernica -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" class="artist-painting">
+                            <rect width="400" height="300" fill="#E8E8E8"/>
+                            <!-- Cubist forms - destruction -->
+                            <polygon points="80,100 120,80 140,120 100,140" fill="#333" opacity="0.8"/>
+                            <polygon points="200,50 250,40 270,100 220,110" fill="#555" opacity="0.7"/>
+                            <!-- Bull -->
+                            <circle cx="60" cy="180" r="25" fill="#1a1a1a"/>
+                            <polygon points="60,160 55,140 65,140" fill="#1a1a1a"/>
+                            <line x1="50" y1="195" x2="40" y2="220" stroke="#1a1a1a" stroke-width="3"/>
+                            <line x1="70" y1="195" x2="80" y2="220" stroke="#1a1a1a" stroke-width="3"/>
+                            <!-- Geometric chaos -->
+                            <polygon points="180,150 220,140 230,180 190,190" fill="#2a2a2a" opacity="0.6"/>
+                            <polygon points="150,220 180,210 190,250 160,260" fill="#444" opacity="0.7"/>
+                            <polygon points="250,200 290,190 310,240 270,250" fill="#333" opacity="0.8"/>
+                            <!-- Fragmented figure -->
+                            <circle cx="300" cy="100" r="15" fill="#555" opacity="0.6"/>
+                            <polygon points="285,130 315,130 310,160 290,160" fill="#3a3a3a" opacity="0.7"/>
+                            <!-- Dramatic lines -->
+                            <line x1="150" y1="80" x2="250" y2="150" stroke="#000" stroke-width="2" opacity="0.5"/>
+                            <line x1="200" y1="200" x2="100" y2="250" stroke="#000" stroke-width="2" opacity="0.5"/>
+                            <!-- Abstract eye/face elements -->
+                            <circle cx="120" cy="250" r="8" fill="#1a1a1a" opacity="0.7"/>
+                            <polygon points="140,230 160,225 165,245 145,250" fill="#333" opacity="0.6"/>
+                        </svg>
+                        <div class="project-overlay">
+                            <span data-en="View Project" data-zh="查看項目">查看項目</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-en="Guernica" data-zh="格爾尼卡">格爾尼卡</h3>
+                        <p data-en="Pablo Picasso's powerful cubist masterpiece protesting the horrors of war with striking monochromatic forms." data-zh="帕勃羅·畢卡索強大的立體派傑作，用醒目的單色形式抗議戰爭的恐怖。">帕勃羅·畢卡索強大的立體派傑作，用醒目的單色形式抗議戰爭的恐怖。</p>
+                        <div class="project-tags">
+                            <span data-en="Picasso" data-zh="畢卡索">畢卡索</span>
+                            <span data-en="Cubism" data-zh="立體派">立體派</span>
+                            <span data-en="1937" data-zh="1937年">1937年</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                            <defs>
+                                <linearGradient id="sunflowerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#FFFACD;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#F0E68C;stop-opacity:1" />
+                                </linearGradient>
+                                <radialGradient id="sunflowerCenter">
+                                    <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                    <stop offset="50%" style="stop-color:#FFA500;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#8B6914;stop-opacity:1" />
+                                </radialGradient>
+                            </defs>
+                            <rect width="300" height="400" fill="url(#sunflowerBg)"/>
+                            <!-- Stems -->
+                            <path d="M 150,400 Q 145,300 140,200 Q 138,120 140,80" stroke="#6B8E23" stroke-width="4" fill="none" opacity="0.8"/>
+                            <!-- Leaves -->
+                            <ellipse cx="100" cy="280" rx="18" ry="35" fill="#7BA428" transform="rotate(-60 100 280)"/>
+                            <ellipse cx="110" cy="200" rx="16" ry="30" fill="#8BB836" transform="rotate(40 110 200)"/>
+                            <!-- Petals outer -->
+                            <circle cx="100" cy="60" r="16" fill="#FFD700"/>
+                            <circle cx="116" cy="50" r="16" fill="#FFD700"/>
+                            <circle cx="130" cy="62" r="16" fill="#FFE135"/>
+                            <circle cx="140" cy="80" r="16" fill="#FFD700"/>
+                            <circle cx="140" cy="100" r="16" fill="#FFE135"/>
+                            <circle cx="130" cy="118" r="16" fill="#FFD700"/>
+                            <circle cx="110" cy="128" r="16" fill="#FFE135"/>
+                            <circle cx="90" cy="118" r="16" fill="#FFD700"/>
+                            <circle cx="80" cy="100" r="16" fill="#FFE135"/>
+                            <circle cx="80" cy="80" r="16" fill="#FFD700"/>
+                            <circle cx="90" cy="62" r="16" fill="#FFE135"/>
+                            <circle cx="110" cy="48" r="15" fill="#FFD700"/>
+                            <!-- Petals middle -->
+                            <circle cx="105" cy="65" r="13" fill="#FFA500"/>
+                            <circle cx="120" cy="70" r="13" fill="#FFA500"/>
+                            <circle cx="130" cy="85" r="13" fill="#FFB347"/>
+                            <circle cx="125" cy="105" r="13" fill="#FFA500"/>
+                            <circle cx="110" cy="115" r="13" fill="#FFB347"/>
+                            <circle cx="90" cy="105" r="13" fill="#FFA500"/>
+                            <circle cx="85" cy="85" r="13" fill="#FFB347"/>
+                            <circle cx="95" cy="70" r="13" fill="#FFA500"/>
+                            <!-- Center with texture -->
+                            <circle cx="110" cy="85" r="24" fill="url(#sunflowerCenter)"/>
+                            <!-- Center texture dots -->
+                            <circle cx="102" cy="78" r="2" fill="#8B6914"/>
+                            <circle cx="110" cy="75" r="2" fill="#8B6914"/>
+                            <circle cx="118" cy="78" r="2" fill="#8B6914"/>
+                            <circle cx="105" cy="90" r="2" fill="#8B6914"/>
+                            <circle cx="115" cy="90" r="2" fill="#8B6914"/>
+                            <circle cx="110" cy="100" r="2" fill="#8B6914"/>
+                        </svg>
+                        <div class="project-overlay">
+                            <span data-en="View Project" data-zh="查看項目">查看項目</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-en="Sunflowers Series" data-zh="向日葵系列">向日葵系列</h3>
+                        <p data-en="Vibrant sunflower paintings echoing Van Gogh's iconic post-impressionist style and expressive brushwork." data-zh="充滿活力的向日葵繪畫，呼應梵高標誌性的後印象派風格和表現力筆觸。">充滿活力的向日葵繪畫，呼應梵高標誌性的後印象派風格和表現力筆觸。</p>
+                        <div class="project-tags">
+                            <span data-en="Post-Impressionism" data-zh="後印象派">後印象派</span>
+                            <span data-en="Vibrant Colors" data-zh="鮮豔色彩">鮮豔色彩</span>
+                            <span data-en="Gallery Art" data-zh="畫廊藝術">畫廊藝術</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Water Lilies - Inspired by Monet -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <svg class="flower-artwork" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="lilyBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#E0F4FF;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#B0E0E6;stop-opacity:1" />
+                                </linearGradient>
+                                <radialGradient id="lilyCenter">
+                                    <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#DAA520;stop-opacity:1" />
+                                </radialGradient>
+                            </defs>
+                            <rect width="300" height="400" fill="url(#lilyBg)"/>
+                            <!-- Water ripples -->
+                            <circle cx="150" cy="200" r="80" fill="none" stroke="#B0E0E6" stroke-width="1" opacity="0.4"/>
+                            <circle cx="150" cy="200" r="100" fill="none" stroke="#B0E0E6" stroke-width="1" opacity="0.2"/>
+                            <!-- Lily pads -->
+                            <circle cx="100" cy="180" r="45" fill="#90EE90" opacity="0.6"/>
+                            <circle cx="200" cy="220" r="50" fill="#7CB342" opacity="0.5"/>
+                            <!-- Main water lily petals -->
+                            <ellipse cx="130" cy="160" rx="18" ry="25" fill="#F5F5DC" transform="rotate(-30 130 160)"/>
+                            <ellipse cx="160" cy="155" rx="18" ry="25" fill="#FFFACD" transform="rotate(30 160 155)"/>
+                            <ellipse cx="180" cy="175" rx="18" ry="25" fill="#F5F5DC" transform="rotate(60 180 175)"/>
+                            <ellipse cx="175" cy="205" rx="18" ry="25" fill="#FFFACD" transform="rotate(120 175 205)"/>
+                            <ellipse cx="140" cy="225" rx="18" ry="25" fill="#F5F5DC" transform="rotate(150 140 225)"/>
+                            <ellipse cx="110" cy="210" rx="18" ry="25" fill="#FFFACD" transform="rotate(-120 110 210)"/>
+                            <!-- Inner petals -->
+                            <ellipse cx="135" cy="175" rx="12" ry="18" fill="#FFE4B5" transform="rotate(-20 135 175)"/>
+                            <ellipse cx="160" cy="172" rx="12" ry="18" fill="#FFDAB9" transform="rotate(20 160 172)"/>
+                            <ellipse cx="170" cy="190" rx="12" ry="18" fill="#FFE4B5" transform="rotate(70 170 190)"/>
+                            <ellipse cx="150" cy="215" rx="12" ry="18" fill="#FFDAB9" transform="rotate(140 150 215)"/>
+                            <ellipse cx="120" cy="205" rx="12" ry="18" fill="#FFE4B5" transform="rotate(-140 120 205)"/>
+                            <!-- Center stamens -->
+                            <circle cx="145" cy="190" r="14" fill="url(#lilyCenter)"/>
+                            <circle cx="142" cy="185" r="2" fill="#FF6347" opacity="0.7"/>
+                            <circle cx="148" cy="185" r="2" fill="#FF6347" opacity="0.7"/>
+                            <circle cx="145" cy="195" r="2" fill="#FF6347" opacity="0.7"/>
+                        </svg>
+                        <div class="project-overlay">
+                            <span data-en="View Project" data-zh="查看項目">查看項目</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-en="Water Lilies" data-zh="睡蓮">睡蓮</h3>
+                        <p data-en="Impressionist water lily paintings reminiscent of Monet's peaceful garden scenes with soft color transitions." data-zh="印象派睡蓮繪畫，呼應莫奈寧靜的花園場景和柔和的色彩過渡。">印象派睡蓮繪畫，呼應莫奈寧靜的花園場景和柔和的色彩過渡。</p>
+                        <div class="project-tags">
+                            <span data-en="Impressionism" data-zh="印象派">印象派</span>
+                            <span data-en="Water Garden" data-zh="水花園">水花園</span>
+                            <span data-en="Soft Colors" data-zh="柔和色彩">柔和色彩</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Iris Flowers - Inspired by Van Gogh -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <svg class="flower-artwork" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="irisBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#F0FFFF;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#E6F3FF;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <rect width="300" height="400" fill="url(#irisBg)"/>
+                            <!-- Stems -->
+                            <path d="M 120,400 Q 118,300 115,200 Q 112,100 110,60" stroke="#556B2F" stroke-width="3" fill="none"/>
+                            <path d="M 160,400 Q 162,300 165,200 Q 168,100 170,60" stroke="#556B2F" stroke-width="3" fill="none"/>
+                            <!-- Leaves -->
+                            <ellipse cx="80" cy="300" rx="12" ry="40" fill="#6B8E23" transform="rotate(-40 80 300)"/>
+                            <ellipse cx="140" cy="250" rx="14" ry="45" fill="#7CB342" transform="rotate(35 140 250)"/>
+                            <!-- Iris 1 - Purple -->
+                            <circle cx="110" cy="70" r="3" fill="#FFD700"/>
+                            <!-- Upper petals (standards) -->
+                            <ellipse cx="100" cy="45" rx="12" ry="22" fill="#663399" transform="rotate(-30 100 45)"/>
+                            <ellipse cx="120" cy="45" rx="12" ry="22" fill="#7B68EE" transform="rotate(30 120 45)"/>
+                            <!-- Lower petals (falls) -->
+                            <ellipse cx="95" cy="85" rx="14" ry="20" fill="#4B0082" transform="rotate(-20 95 85)"/>
+                            <ellipse cx="125" cy="85" rx="14" ry="20" fill="#663399" transform="rotate(20 125 85)"/>
+                            <!-- Center beard -->
+                            <ellipse cx="110" cy="75" rx="8" ry="12" fill="#9370DB"/>
+                            <ellipse cx="110" cy="75" rx="4" ry="8" fill="#FFD700" opacity="0.6"/>
+                            <!-- Iris 2 - Blue -->
+                            <circle cx="170" cy="70" r="3" fill="#FFD700"/>
+                            <!-- Upper petals (standards) -->
+                            <ellipse cx="160" cy="45" rx="12" ry="22" fill="#4169E1" transform="rotate(-30 160 45)"/>
+                            <ellipse cx="180" cy="45" rx="12" ry="22" fill="#1E90FF" transform="rotate(30 180 45)"/>
+                            <!-- Lower petals (falls) -->
+                            <ellipse cx="155" cy="85" rx="14" ry="20" fill="#00008B" transform="rotate(-20 155 85)"/>
+                            <ellipse cx="185" cy="85" rx="14" ry="20" fill="#4169E1" transform="rotate(20 185 85)"/>
+                            <!-- Center beard -->
+                            <ellipse cx="170" cy="75" rx="8" ry="12" fill="#87CEEB"/>
+                            <ellipse cx="170" cy="75" rx="4" ry="8" fill="#FFD700" opacity="0.6"/>
+                        </svg>
+                        <div class="project-overlay">
+                            <span data-en="View Project" data-zh="查看項目">查看項目</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-en="Iris Garden" data-zh="鳶尾花園">鳶尾花園</h3>
+                        <p data-en="Elegant iris paintings with rich purple and blue tones, celebrating the flower's delicate structure and beauty." data-zh="優雅的鳶尾花繪畫，具有豐富的紫色和藍色調，慶祝花朵的細膩結構和美麗。">優雅的鳶尾花繪畫，具有豐富的紫色和藍色調，慶祝花朵的細膩結構和美麗。</p>
+                        <div class="project-tags">
+                            <span data-en="Floral" data-zh="花卉">花卉</span>
+                            <span data-en="Fine Art" data-zh="美術">美術</span>
+                            <span data-en="Garden" data-zh="花園">花園</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cherry Blossoms - Inspired by Japanese Art -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <svg class="flower-artwork" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="cherryBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#FFE4E1;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#FFC0CB;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <rect width="300" height="400" fill="url(#cherryBg)"/>
+                            <!-- Branch -->
+                            <path d="M 80,350 Q 100,300 120,240 Q 140,180 150,100" stroke="#8B4513" stroke-width="4" fill="none"/>
+                            <path d="M 150,100 Q 160,80 180,60" stroke="#8B4513" stroke-width="3" fill="none"/>
+                            <!-- Blossoms cluster 1 -->
+                            <g class="blossom" transform="translate(100, 160)">
+                                <ellipse cx="-8" cy="-8" rx="6" ry="8" fill="#FFB6D9"/>
+                                <ellipse cx="8" cy="-8" rx="6" ry="8" fill="#FFB6D9"/>
+                                <ellipse cx="10" cy="5" rx="6" ry="8" fill="#FFC0DC"/>
+                                <ellipse cx="-10" cy="5" rx="6" ry="8" fill="#FFC0DC"/>
+                                <circle cx="0" cy="0" r="5" fill="#FFD700"/>
+                            </g>
+                            <!-- Blossoms cluster 2 -->
+                            <g class="blossom" transform="translate(130, 130)">
+                                <ellipse cx="-8" cy="-8" rx="6" ry="8" fill="#FFB6D9"/>
+                                <ellipse cx="8" cy="-8" rx="6" ry="8" fill="#FFB6D9"/>
+                                <ellipse cx="10" cy="5" rx="6" ry="8" fill="#FFC0DC"/>
+                                <ellipse cx="-10" cy="5" rx="6" ry="8" fill="#FFC0DC"/>
+                                <circle cx="0" cy="0" r="5" fill="#FFD700"/>
+                            </g>
+                            <!-- Blossoms cluster 3 -->
+                            <g class="blossom" transform="translate(160, 110)">
+                                <ellipse cx="-8" cy="-8" rx="6" ry="8" fill="#FFB6D9"/>
+                                <ellipse cx="8" cy="-8" rx="6" ry="8" fill="#FFB6D9"/>
+                                <ellipse cx="10" cy="5" rx="6" ry="8" fill="#FFC0DC"/>
+                                <ellipse cx="-10" cy="5" rx="6" ry="8" fill="#FFC0DC"/>
+                                <circle cx="0" cy="0" r="5" fill="#FFD700"/>
+                            </g>
+                            <!-- Scattered petals -->
+                            <ellipse cx="110" cy="200" rx="3" ry="4" fill="#FFB6D9" opacity="0.6" transform="rotate(25 110 200)"/>
+                            <ellipse cx="145" cy="170" rx="3" ry="4" fill="#FFB6D9" opacity="0.5" transform="rotate(-30 145 170)"/>
+                            <ellipse cx="175" cy="140" rx="3" ry="4" fill="#FFC0DC" opacity="0.6" transform="rotate(45 175 140)"/>
+                            <ellipse cx="120" cy="280" rx="3" ry="4" fill="#FFB6D9" opacity="0.4" transform="rotate(-50 120 280)"/>
+                        </svg>
+                        <div class="project-overlay">
+                            <span data-en="View Project" data-zh="查看項目">查看項目</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-en="Cherry Blossoms" data-zh="櫻花">櫻花</h3>
+                        <p data-en="Delicate cherry blossom paintings inspired by Japanese traditional art, capturing fleeting spring beauty." data-zh="精緻的櫻花繪畫，受日本傳統藝術啟發，捕捉短暫的春日美景。">精緻的櫻花繪畫，受日本傳統藝術啟發，捕捉短暫的春日美景。</p>
+                        <div class="project-tags">
+                            <span data-en="Japanese Art" data-zh="日本藝術">日本藝術</span>
+                            <span data-en="Spring" data-zh="春季">春季</span>
+                            <span data-en="Traditional" data-zh="傳統">傳統</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wildflowers - Modern Art -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <svg class="flower-artwork" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="wildBg" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#FFFACD;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#F0E68C;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <rect width="300" height="400" fill="url(#wildBg)"/>
+                            <!-- Stems -->
+                            <path d="M 80,400 Q 78,320 75,240" stroke="#556B2F" stroke-width="2.5" fill="none" opacity="0.7"/>
+                            <path d="M 150,400 Q 150,300 148,200" stroke="#556B2F" stroke-width="2.5" fill="none" opacity="0.7"/>
+                            <path d="M 220,400 Q 222,320 225,240" stroke="#556B2F" stroke-width="2.5" fill="none" opacity="0.7"/>
+                            <!-- Wildflower 1 - Orange -->
+                            <g class="wildflower" transform="translate(75, 200)">
+                                <circle cx="0" cy="-12" r="5" fill="#FF8C00"/>
+                                <circle cx="8" cy="-8" r="5" fill="#FF8C00"/>
+                                <circle cx="10" cy="2" r="5" fill="#FFA500"/>
+                                <circle cx="4" cy="10" r="5" fill="#FF8C00"/>
+                                <circle cx="-8" cy="8" r="5" fill="#FFA500"/>
+                                <circle cx="-10" cy="0" r="5" fill="#FF8C00"/>
+                                <circle cx="0" cy="0" r="4" fill="#FFD700"/>
+                            </g>
+                            <!-- Wildflower 2 - Purple -->
+                            <g class="wildflower" transform="translate(148, 150)">
+                                <circle cx="0" cy="-12" r="5" fill="#9370DB"/>
+                                <circle cx="8" cy="-8" r="5" fill="#9370DB"/>
+                                <circle cx="10" cy="2" r="5" fill="#DA70D6"/>
+                                <circle cx="4" cy="10" r="5" fill="#9370DB"/>
+                                <circle cx="-8" cy="8" r="5" fill="#DA70D6"/>
+                                <circle cx="-10" cy="0" r="5" fill="#9370DB"/>
+                                <circle cx="0" cy="0" r="4" fill="#FFD700"/>
+                            </g>
+                            <!-- Wildflower 3 - Pink -->
+                            <g class="wildflower" transform="translate(225, 200)">
+                                <circle cx="0" cy="-12" r="5" fill="#FF69B4"/>
+                                <circle cx="8" cy="-8" r="5" fill="#FF69B4"/>
+                                <circle cx="10" cy="2" r="5" fill="#FF85C1"/>
+                                <circle cx="4" cy="10" r="5" fill="#FF69B4"/>
+                                <circle cx="-8" cy="8" r="5" fill="#FF85C1"/>
+                                <circle cx="-10" cy="0" r="5" fill="#FF69B4"/>
+                                <circle cx="0" cy="0" r="4" fill="#FFD700"/>
+                            </g>
+                            <!-- Additional small flowers -->
+                            <g class="wildflower" transform="translate(110, 120)">
+                                <circle cx="0" cy="-8" r="3" fill="#FFD700"/>
+                                <circle cx="5" cy="-5" r="3" fill="#FFD700"/>
+                                <circle cx="6" cy="2" r="3" fill="#FFA500"/>
+                                <circle cx="2" cy="6" r="3" fill="#FFD700"/>
+                                <circle cx="-5" cy="4" r="3" fill="#FFA500"/>
+                                <circle cx="0" cy="0" r="2" fill="#FF8C00"/>
+                            </g>
+                        </svg>
+                        <div class="project-overlay">
+                            <span data-en="View Project" data-zh="查看項目">查看項目</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-en="Wildflower Meadow" data-zh="野花草地">野花草地</h3>
+                        <p data-en="Contemporary wildflower paintings celebrating nature's vibrant diversity and spontaneous beauty in modern art style." data-zh="當代野花繪畫，以現代藝術風格慶祝自然的充滿活力的多樣性和自發美麗。">當代野花繪畫，以現代藝術風格慶祝自然的充滿活力的多樣性和自發美麗。</p>
+                        <div class="project-tags">
+                            <span data-en="Modern Art" data-zh="現代藝術">現代藝術</span>
+                            <span data-en="Nature" data-zh="自然">自然</span>
+                            <span data-en="Contemporary" data-zh="當代">當代</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-en="Get In Touch" data-zh="取得聯絡">取得聯絡</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p data-en="I'm always interested in hearing about new projects and opportunities." data-zh="我始終對新項目和機會感興趣。">我始終對新項目和機會感興趣。</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">✉️</div>
+                            <div class="method-content">
+                                <p data-en="Email" data-zh="電子郵件">電子郵件</p>
+                                <a href="mailto:alex@example.com">alex.chen@creative.dev</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="method-icon">📱</div>
+                            <div class="method-content">
+                                <p data-en="Phone" data-zh="電話">電話</p>
+                                <a href="tel:+886912345678">+886 9 1234 5678</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="method-icon">📍</div>
+                            <div class="method-content">
+                                <p data-en="Location" data-zh="位置">位置</p>
+                                <span data-en="Taipei, Taiwan" data-zh="台北，台灣">台北，台灣</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <p data-en="Follow me on:" data-zh="在以下平台追蹤我:">在以下平台追蹤我:</p>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon" title="LinkedIn">in</a>
+                            <a href="#" class="social-icon" title="GitHub">gh</a>
+                            <a href="#" class="social-icon" title="Instagram">📷</a>
+                            <a href="#" class="social-icon" title="Twitter">𝕏</a>
+                            <a href="#" class="social-icon" title="Dribbble">🎯</a>
+                            <a href="#" class="social-icon" title="Behance">be</a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name / 你的名字" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email / 你的郵件" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject / 主題" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message / 你的訊息" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" data-en="Send Message" data-zh="發送訊息">發送訊息</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p data-en="© 2024 Alex Chen. All rights reserved." data-zh="© 2024 Alex Chen。版權所有。">© 2024 Alex Chen。版權所有。</p>
+                <p class="footer-tagline" data-en="Crafted with passion and precision" data-zh="用熱情和精準打造">用熱情和精準打造</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+
+    <!-- Cursor -->
+    <div class="custom-cursor"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
